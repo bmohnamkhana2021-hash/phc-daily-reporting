@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHC reporting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="" id="phcReport">
+        <h1>Reporting Form for PHC</h1>
+        <p id="sub">Namkhana Block, Diamond Harbour HD</p>
+
+    <div class="grid">
+        <div class="group">
+        <label for="phc">Report Unit: </label>    
+        <select name="phc" id="phc" required>
+            <option value="">--Select PHC--</option>
+            <option value="Narayanpur PHC">Narayanpur PHC</option>
+            <option value="Maharajganj PHC">Maharajganj PHC</option>
+            <option value="Freserganj PHC">Freserganj PHC</option>
+            <option value="Bagdanga Moushuni PHC">Bagdanga Moushuni PHC</option>
+        </select>
+        </div>
+        <div class="group">
+            <label for="date">Date of Census:</label>
+            <input type="date" id="date" name="date" required>
+        </div>
+    </div>
+
+        <fieldset>
+            <legend>OPD Census</legend>
+            <div class="grid">
+ <div class="group">
+            <label for="new">New OPD Patient : </label>
+            <input type="number" id="new" name="new" min=0 required>
+        </div>
+        <div class="group">
+            <label for="old">Follow up (old) OPD Patient : </label>
+            <input type="number" id="old" name="old" min=0 required>
+        </div>        
+    </div>    
+    <div class="group">
+            <label for="total">Total OPD Patient : </label>
+            <input type="number" id="total" name="total" min=0 readonly>
+        </div>
+        </fieldset>
+        <fieldset>
+            <legend>Emergency & Admission</legend>
+        <div class="grid">
+            <div class="group">
+                <label for="emergency">Footfall at Emergency : </label>
+                <input type="number" name="emergency" id="emergency">
+            </div>
+             <div class="group">
+                <label for="admission">Admission : </label>
+                <input type="number" name="admission" id="admission">
+            </div>
+        </div>
+        </fieldset>
+        <fieldset>
+            <legend>Delivery</legend>
+        <div class="del">
+            <div class="group">
+                <label for="delivery">Delivery:</label>
+                <input type="number" id="delivery"  name="delivery">
+            </div>
+<div class="group">
+                <label for="live">Live Birth:</label>
+                <input type="number" id="live"  name="live">
+            </div>
+            <div class="group">
+                <label for="still">Still Birth:</label>
+                <input type="number" id="still" name="still">
+            </div>
+        </div>
+        </fieldset>
+        <fieldset>
+            <legend>Tele-Consultation Service</legend>
+            <div class="group">
+                <label for="tm">Telemedicine :</label>
+                <input type="number" id="tm" name="tm" required>
+            </div>
+        </fieldset>
+        <button type="submit">Submit Report</button>
+        <footer>@developed by Arthita Roy, EA, BPMU</footer>
+    </form>
+    <script src="main.js"></script>
+    
+</body>
+</html>
